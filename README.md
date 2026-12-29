@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة semver4 للغة APL
 
 مكتبة semver4 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `semver4`.
